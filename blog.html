@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Relasi Kuasa & Etika Digital | Blog Mahasiswa</title>
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Link ke CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- 1. Progress Bar (Sekarang pakai JS biar pasti jalan) -->
+    <div class="progress-container">
+      <div class="progress-bar" id="myBar"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+      <div class="nav-container">
+        <!-- 2. Logo Univ (Pakai icon umum biar aman dari broken link) -->
+        <a href="#" class="logo-area">
+          <!-- Contoh pakai icon topi wisuda dari flaticon (direct image kadang diblokir, jadi pakai url aman atau assets lokal) -->
+          <!-- Kita ganti pakai SVG inline atau URL yang lebih stabil -->
+          <img
+            src="https://img.icons8.com/color/96/university.png"
+            alt="Logo Univ"
+            class="univ-logo"
+          />
+          <div class="blog-title">Tech<span>Ethic</span>.Student</div>
+        </a>
+
+        <a href="#" class="back-btn">About Me</a>
+      </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="article-header">
+      <div class="article-header-content">
+        <span class="article-category">⚖️ Cyber Law & Society</span>
+
+        <h1>
+          Relasi Kuasa di Platform Digital: Siapa yang Sebenarnya Mengatur Kita?
+        </h1>
+
+        <div class="article-meta-header">
+          <div
+            class="author-info"
+            style="display: flex; align-items: center; gap: 0.5rem"
+          >
+            <div class="author-avatar">
+              <!-- Avatar -->
+              <img
+                src="https://api.dicebear.com/9.x/avataaars/svg?seed=Felix"
+                alt="Avatar"
+              />
+            </div>
+            <span>[Nama Kamu]</span>
+          </div>
+          <span>📅 27 Nov 2024</span>
+          <span>⏱️ 7 min read</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="article-container">
+      <article class="article-content">
+        <!-- Intro Section -->
+        <p>
+          Pernah nggak sih video YouTube kamu kena <em>takedown</em> tiba-tiba
+          cuma karena ada lagu latar 5 detik? Atau postingan Instagram dihapus
+          karena dianggap melanggar "Community Guidelines"? Kalau pernah,
+          selamat datang di dunia di mana hukum negara bukan satu-satunya aturan
+          main.
+        </p>
+
+        <p>
+          Sebagai mahasiswa informatika, kita sering melihat internet sebagai
+          ruang kebebasan. Tapi faktanya, ada tangan tak terlihat yang mengatur
+          apa yang boleh dan tidak boleh kita lihat. Mari kita bedah bagaimana
+          relasi kuasa bekerja di balik layar gadget kita.
+        </p>
+
+        <!-- 🖼️ GAMBAR 1 -->
+        <figure class="img-full">
+          <img
+            src="https://images.unsplash.com/photo-1555421689-491a97ff2040?w=800&auto=format&fit=crop"
+            alt="Ilustrasi Kode Digital"
+          />
+          <figcaption>
+            Gambar 1: Algoritma yang mengatur segalanya. <br />
+            <small
+              >Sumber:
+              <a
+                href="https://unsplash.com/photos/person-using-macbook-pro-dark-mode-IanD68"
+                target="_blank"
+                >Markus Spiske</a
+              >
+              di Unsplash</small
+            >
+          </figcaption>
+        </figure>
+
+        <h2>1. Relasi Kuasa: Algoritma sebagai "Polisi" Baru</h2>
+
+        <!-- 🖼️ GAMBAR 2 (Float Right) -->
+        <figure class="figure-float-right">
+          <img
+            src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=500&auto=format&fit=crop"
+            alt="Server Data"
+          />
+          <figcaption>
+            Gambar 2: Pusat kendali platform.<br />
+            <small
+              >Sumber:
+              <a href="https://unsplash.com" target="_blank">Taylor Vick</a> di
+              Unsplash</small
+            >
+          </figcaption>
+        </figure>
+
+        <p>
+          Di platform raksasa seperti YouTube, Instagram, atau Blogger, konsep
+          hukum tradisional bergeser. Kita tidak lagi hanya tunduk pada UU ITE
+          atau Undang-Undang Hak Cipta negara, tapi pada
+          <strong>Terms of Service (ToS)</strong>. Ini adalah bentuk relasi
+          kuasa yang unik.
+        </p>
+
+        <p>
+          Platform memiliki kuasa mutlak (sovereignty) atas ruang digital
+          mereka. Mereka menggunakan sistem otomatis—seperti
+          <em>Content ID</em> di YouTube—untuk memindai miliaran konten. Di
+          sini, mesinlah yang menjadi hakim, juri, sekaligus eksekutor. Jika
+          algoritma bilang kontenmu melanggar, seringkali "hukumannya"
+          (takedown/banned) terjadi seketika tanpa pengadilan.
+        </p>
+
+        <p>
+          Posisi tawar kita sebagai user? Sangat lemah. Kita cuma bisa klik "I
+          Agree" atau tidak pakai aplikasinya sama sekali.
+        </p>
+
+        <div style="clear: both"></div>
+        <!-- Membersihkan float layout -->
+
+        <!-- Konsep Box -->
+        <div class="concept-box">
+          <h3>🤖 Code is Law</h3>
+          <p>
+            Lawrence Lessig pernah bilang, "Code is Law". Di dunia digital,
+            arsitektur kode program mengatur perilaku kita lebih ketat daripada
+            hukum tertulis. Jika kode tidak mengizinkanmu mengunduh video, maka
+            kamu "tidak bisa" melakukannya, terlepas dari apakah itu legal atau
+            tidak secara hukum.
+          </p>
+        </div>
+
+        <h2>2. Kepatuhan Digital: Siapa Untung, Siapa Buntung?</h2>
+
+        <p>
+          Ketika seorang mahasiswa memilih untuk patuh (atau tidak patuh) pada
+          hukum digital, ada implikasi ekonomi dan sosial yang terjadi. Mari
+          kita lihat petanya:
+        </p>
+
+        <!-- Tabel Perbandingan -->
+        <div class="comparison-box">
+          <div class="col-benefit list-check">
+            <div class="col-header">
+              <span style="font-size: 1.5rem">📈</span> Siapa yang Diuntungkan?
+            </div>
+            <ul>
+              <li>
+                <strong>Platform Besar:</strong> Kepatuhan user menjauhkan
+                mereka dari tuntutan hukum mahal.
+              </li>
+              <li>
+                <strong>Pemegang Hak Cipta:</strong> Label musik/film mendapat
+                royalti maksimal.
+              </li>
+              <li>
+                <strong>Mahasiswa (Jangka Panjang):</strong> Membangun reputasi
+                bersih tanpa risiko blacklist.
+              </li>
+            </ul>
+          </div>
+          <div class="col-loss list-cross">
+            <div class="col-header">
+              <span style="font-size: 1.5rem">📉</span> Siapa yang Rugi?
+            </div>
+            <ul>
+              <li>
+                <strong>Kreator Kecil:</strong> Sering kena "salah tangkap"
+                algoritma copyright.
+              </li>
+              <li>
+                <strong>Mahasiswa (Jangka Pendek):</strong> Biaya mahal untuk
+                lisensi software/aset legal.
+              </li>
+              <li>
+                <strong>Budaya Arsip:</strong> Konten sejarah bisa hilang karena
+                lisensi kadaluarsa.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 🖼️ GAMBAR 3 & 4 (Grid) -->
+        <div class="image-grid">
+          <figure>
+            <img
+              src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&auto=format&fit=crop"
+              alt="Mahasiswa Kolaborasi"
+            />
+            <figcaption>
+              Gambar 3: Kolaborasi & Tools.<br />
+              <small
+                >Sumber:
+                <a href="https://unsplash.com" target="_blank">Annie Spratt</a>
+                di Unsplash</small
+              >
+            </figcaption>
+          </figure>
+          <figure>
+            <img
+              src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=600&auto=format&fit=crop"
+              alt="Hukum dan Palu"
+            />
+            <figcaption>
+              Gambar 4: Hukum vs Teknologi.<br />
+              <small
+                >Sumber:
+                <a href="https://unsplash.com" target="_blank">Tingey Law</a> di
+                Unsplash</small
+              >
+            </figcaption>
+          </figure>
+        </div>
+
+        <h2>3. Pedang Bermata Dua: Melindungi vs Membatasi</h2>
+
+        <p>
+          Kebijakan copyright sebenarnya dibuat dengan niat mulia: memastikan
+          pencipta bisa makan dari karyanya. Tanpa perlindungan ini, musisi atau
+          programmer mungkin enggan berkarya karena takut karyanya dicuri.
+        </p>
+
+        <p>
+          Namun, di sisi lain, kebijakan yang terlalu kaku (over-protection)
+          bisa membunuh kreativitas. Budaya internet adalah budaya
+          <em>Remix</em>. Meme, video reaksi, atau cover lagu adalah bentuk
+          kreativitas baru yang sering berbenturan dengan aturan copyright kaku.
+        </p>
+
+        <blockquote>
+          "Kreativitas tidak lahir dari ruang hampa. Ia selalu berdiri di atas
+          pundak karya-karya sebelumnya."
+        </blockquote>
+
+        <p>
+          Jika setiap kutipan harus bayar, atau setiap potongan klip 3 detik
+          harus izin tertulis, maka inovasi akan macet. Di sinilah pentingnya
+          kita memahami konsep <strong>Fair Use</strong> (penggunaan wajar) dan
+          lisensi terbuka seperti <strong>Creative Commons</strong>.
+        </p>
+
+        <!-- 🖼️ GAMBAR 5 -->
+        <figure class="img-full">
+          <img
+            src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&auto=format&fit=crop"
+            alt="Tim Kreatif Diskusi"
+          />
+          <figcaption>
+            Gambar 5: Mencari jalan tengah.<br />
+            <small
+              >Sumber:
+              <a href="https://unsplash.com" target="_blank">Marvin Meyer</a> di
+              Unsplash</small
+            >
+          </figcaption>
+        </figure>
+      </article>
+
+      <!-- Section Refleksi -->
+      <section class="reflective-section">
+        <h2>🪞 Refleksi Pribadi</h2>
+        <p>
+          Menulis artikel ini menyadarkan saya bahwa sebagai mahasiswa IT, kita
+          adalah calon arsitek dunia digital masa depan. Kode yang akan kita
+          tulis nanti mungkin akan menjadi "hukum" bagi user lain. Apakah kita
+          akan membuat sistem yang adil, atau justru memperparah ketimpangan
+          kuasa?
+        </p>
+        <p>
+          Mulai sekarang, saya tidak hanya melihat "Terms of Service" sebagai
+          teks panjang yang membosankan, tapi sebagai kontrak sosial yang perlu
+          dikritisi. Mari menjadi kreator yang tidak hanya jago teknis, tapi
+          juga melek etika.
+        </p>
+      </section>
+
+      <!-- License Footer -->
+      <div class="license-box">
+        <h3>📜 Lisensi Konten</h3>
+        <p>Artikel ini dilisensikan di bawah <strong>CC-BY-SA 4.0</strong>.</p>
+        <p style="font-size: 0.8rem; color: #666; margin-top: 0.5rem">
+          <em
+            >Disclaimer: Gambar ilustrasi digunakan untuk tujuan edukasi di
+            bawah prinsip Fair Use atau lisensi bebas royalti (Unsplash). Hak
+            cipta gambar tetap pada fotografer masing-masing.</em
+          >
+        </p>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2024 TechEthic Student. Built with code & conscience.</p>
+    </footer>
+
+    <!-- JAVASCRIPT UNTUK PROGRESS BAR -->
+    <script>
+      // Saat user scroll, jalankan fungsi myFunction
+      window.onscroll = function () {
+        myFunction();
+      };
+
+      function myFunction() {
+        var winScroll =
+          document.body.scrollTop || document.documentElement.scrollTop;
+        var height =
+          document.documentElement.scrollHeight -
+          document.documentElement.clientHeight;
+        var scrolled = (winScroll / height) * 100;
+        document.getElementById("myBar").style.width = scrolled + "%";
+      }
+    </script>
+  </body>
+</html>
