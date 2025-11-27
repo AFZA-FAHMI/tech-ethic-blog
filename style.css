@@ -1,5 +1,5 @@
-/* 🎨 STYLE BLOG v2.1 - Edisi Chii (Fix & Polish)
-   Updated: Progress bar JS support, Source Image styling, Mobile friendly tweaks.
+/* 🎨 STYLE BLOG v3.0 - Clean & Professional
+   Updated: Typography untuk teks panjang, List styling, dan layout yang lebih rapi.
 */
 
 * {
@@ -9,70 +9,62 @@
 }
 
 :root {
-  --primary: #6366f1;
-  --primary-dark: #4f46e5;
-  --text: #1f2937;
-  --text-light: #4b5563;
+  --primary: #4f46e5; /* Indigo yang lebih serius */
+  --primary-light: #818cf8;
+  --text: #334155; /* Slate color untuk teks (lebih nyaman di mata) */
+  --text-dark: #0f172a;
   --bg: #f8fafc;
   --white: #ffffff;
   --border: #e2e8f0;
   --accent: #f59e0b;
-  --success: #10b981;
-  --danger: #ef4444;
+  --quote-bg: #fff7ed;
+  --highlight: #e0e7ff;
 }
 
 html {
-  scroll-behavior: smooth; /* Efek scroll halus */
+  scroll-behavior: smooth;
 }
 
 body {
-  font-family: "Inter", sans-serif;
-  background: var(--bg);
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  background-color: var(--bg);
+  /* Pattern halus di background */
+  background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+  background-size: 24px 24px;
   color: var(--text);
   line-height: 1.8;
   overflow-x: hidden;
 }
 
-/* ═══════════════════════════════════════════════════════════════
-   📊 READING PROGRESS BAR (Updated)
-   Sekarang dikontrol via JavaScript biar jalan di semua browser
-   ═══════════════════════════════════════════════════════════════ */
+/* Progress Bar */
 .progress-container {
   position: fixed;
   top: 0;
   left: 0;
   width: 100%;
-  height: 5px;
-  background: rgba(99, 102, 241, 0.1); /* Track tipis transparan */
-  z-index: 2000; /* Paling atas */
+  height: 4px;
+  background: transparent;
+  z-index: 2000;
 }
 
 .progress-bar {
   height: 100%;
-  background: linear-gradient(90deg, var(--primary), var(--accent));
+  background: linear-gradient(90deg, var(--primary), var(--primary-light));
   width: 0%;
-  border-radius: 0 2px 2px 0;
-  box-shadow: 0 0 10px rgba(99, 102, 241, 0.5);
+  box-shadow: 0 2px 4px rgba(79, 70, 229, 0.3);
   transition: width 0.1s ease-out;
 }
 
 /* Navigation */
 nav {
-  background: rgba(255, 255, 255, 0.95);
-  padding: 0.8rem 2rem;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 1rem 2rem;
   position: fixed;
   width: 100%;
   top: 0;
   z-index: 1000;
-  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
-  backdrop-filter: blur(8px);
-  border-bottom: 1px solid var(--border);
-  transition: transform 0.3s ease;
-}
-
-/* Class untuk hide nav saat scroll down (opsional, via JS nanti) */
-nav.nav-hidden {
-  transform: translateY(-100%);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(226, 232, 240, 0.8);
 }
 
 .nav-container {
@@ -91,15 +83,14 @@ nav.nav-hidden {
 }
 
 .univ-logo {
-  height: 40px;
+  height: 38px;
   width: auto;
-  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1)); 
 }
 
 .blog-title {
   font-weight: 800;
-  font-size: 1.2rem;
-  color: var(--text);
+  font-size: 1.25rem;
+  color: var(--text-dark);
   letter-spacing: -0.5px;
 }
 
@@ -113,8 +104,8 @@ nav.nav-hidden {
   color: var(--text);
   text-decoration: none;
   padding: 0.5rem 1rem;
-  border-radius: 6px;
-  transition: background 0.2s;
+  border-radius: 8px;
+  transition: all 0.2s;
 }
 
 .back-btn:hover {
@@ -122,21 +113,22 @@ nav.nav-hidden {
   color: var(--primary);
 }
 
-/* Header */
+/* Header Section */
 .article-header {
-  padding: 9rem 2rem 5rem;
+  padding: 10rem 2rem 6rem;
+  /* Gradient overlay yang lebih elegan */
   background-image: linear-gradient(
-      180deg,
-      rgba(15, 23, 42, 0.7) 0%,
-      rgba(15, 23, 42, 0.9) 100%
+      to bottom,
+      rgba(15, 23, 42, 0.8),
+      rgba(15, 23, 42, 0.95)
     ),
-    url("https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1600");
+    url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1600");
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
   color: white;
   text-align: center;
-  min-height: 550px;
+  min-height: 500px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -147,35 +139,42 @@ nav.nav-hidden {
   max-width: 800px;
   margin: 0 auto;
   z-index: 2;
-  animation: fadeInUp 1s ease-out;
+  animation: slideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-@keyframes fadeInUp {
-  from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .article-category {
-  background: var(--accent);
-  color: white;
-  padding: 0.35rem 1.2rem;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+  padding: 0.4rem 1.2rem;
   border-radius: 50px;
-  font-size: 0.75rem;
-  font-weight: 700;
+  font-size: 0.8rem;
+  font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 1.5px;
+  letter-spacing: 1px;
   margin-bottom: 1.5rem;
   display: inline-block;
-  box-shadow: 0 4px 15px rgba(245, 158, 11, 0.3);
 }
 
 .article-header h1 {
   font-family: "Merriweather", serif;
   font-size: 3rem;
-  line-height: 1.2;
+  line-height: 1.3;
   margin-bottom: 1.5rem;
   font-weight: 900;
-  text-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
 }
 
 .article-meta-header {
@@ -185,139 +184,133 @@ nav.nav-hidden {
   gap: 2rem;
   font-size: 0.95rem;
   color: rgba(255, 255, 255, 0.9);
-  flex-wrap: wrap;
-}
-
-.author-avatar {
-  width: 48px;
-  height: 48px;
-  border-radius: 50%;
-  border: 2px solid var(--white);
-  overflow: hidden;
-  background: white;
 }
 
 .author-avatar img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.8);
 }
 
-/* Main Article */
+/* Main Article Container */
 .article-container {
-  max-width: 800px;
+  max-width: 820px;
   margin: -5rem auto 0;
-  padding: 0 1.5rem 4rem;
+  padding: 0 1.5rem 5rem;
   position: relative;
   z-index: 10;
 }
 
 .article-content {
   background: var(--white);
-  border-radius: 16px;
-  padding: 3.5rem;
-  box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+  padding: 4rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.1);
 }
 
-/* Typography */
+/* Typography Enhancements */
 .article-content h2 {
   font-family: "Merriweather", serif;
   font-size: 1.8rem;
   margin: 3rem 0 1.5rem;
-  color: #111827;
-  position: relative;
+  color: var(--text-dark);
+  letter-spacing: -0.02em;
+  border-bottom: 2px solid #f1f5f9;
   padding-bottom: 0.5rem;
-  display: inline-block;
-}
-
-.article-content h2::after {
-  content: '';
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 40%;
-  height: 4px;
-  background: var(--primary);
-  border-radius: 2px;
 }
 
 .article-content h3 {
-    font-size: 1.4rem;
-    margin: 2.5rem 0 1rem;
-    color: var(--text);
-    font-weight: 700;
+  font-family: "Merriweather", serif;
+  font-size: 1.35rem;
+  margin: 2rem 0 1rem;
+  color: var(--text-dark);
+  font-weight: 700;
 }
 
 .article-content p {
   margin-bottom: 1.5rem;
-  font-size: 1.1rem;
-  color: #374151;
+  font-size: 1.125rem;
+  color: var(--text);
   text-align: justify;
 }
 
-/* Drop Cap */
+.article-content strong {
+  color: var(--text-dark);
+  font-weight: 700;
+}
+
+/* Drop Cap untuk paragraf pertama */
 .article-content > p:first-of-type::first-letter {
   float: left;
-  font-size: 4rem;
+  font-size: 4.5rem;
   line-height: 0.8;
-  margin-right: 0.75rem;
+  margin-right: 1rem;
   margin-top: 0.2rem;
   color: var(--primary);
   font-family: "Merriweather", serif;
   font-weight: 900;
 }
 
-/* 🖼️ Images & Captions (Updated) */
+/* List Styling (Penting untuk dokumenmu yang banyak poin) */
+.article-content ul,
+.article-content ol {
+  margin: 1.5rem 0 2rem 1.5rem;
+}
+
+.article-content li {
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+  padding-left: 0.5rem;
+}
+
+.article-content li::marker {
+  color: var(--primary);
+  font-weight: bold;
+}
+
+/* 🖼️ Image Styles */
 figure {
-  margin: 3rem 0;
+  margin: 3.5rem 0;
 }
 
 img {
   border-radius: 12px;
-  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.1);
   transition: transform 0.3s ease;
-  max-width: 100%; /* Safety biar gak overflow */
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 img:hover {
-    transform: translateY(-5px);
+  transform: translateY(-4px);
 }
 
 figcaption {
   text-align: center;
-  font-size: 0.85rem;
-  color: var(--text-light);
+  font-size: 0.875rem;
+  color: #64748b;
   margin-top: 1rem;
-  padding-bottom: 0.5rem;
-  border-bottom: 1px solid var(--border);
-  display: block; /* Pastikan block */
+  font-style: italic;
 }
 
-/* Styling khusus link sumber di caption */
 figcaption a {
-    color: var(--text-light);
-    text-decoration: none;
-    border-bottom: 1px dotted var(--text-light);
-    transition: color 0.2s;
+  color: #64748b;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
 }
 
-figcaption a:hover {
-    color: var(--primary);
-    border-bottom-color: var(--primary);
-}
-
-/* Image Layouts */
+/* Image Layout Variants */
 .img-full {
   width: 100%;
-  height: auto;
 }
 
 .figure-float-right {
   float: right;
   width: 45%;
-  margin-left: 2rem;
-  margin-bottom: 1rem;
-  margin-top: 0.5rem;
+  margin: 0.5rem 0 1.5rem 2rem;
   clear: right;
 }
 
@@ -325,163 +318,113 @@ figcaption a:hover {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 1.5rem;
-  margin: 2.5rem 0;
+  margin: 3rem 0;
 }
 
 .image-grid img {
-    width: 100%;
-    height: 250px;
-    object-fit: cover;
+  height: 280px;
+  object-fit: cover;
 }
 
-/* Boxes */
-.comparison-box {
-    display: flex;
-    gap: 1.5rem;
-    margin: 2.5rem 0;
+/* 🧱 Components */
+
+/* Highlight Box untuk poin penting */
+.highlight-box {
+  background: linear-gradient(to right, #f8fafc, #f1f5f9);
+  border-left: 4px solid var(--primary);
+  padding: 2rem;
+  margin: 2.5rem 0;
+  border-radius: 0 12px 12px 0;
 }
 
-.col-benefit {
-    flex: 1;
-    background: linear-gradient(to bottom right, #ecfdf5, #d1fae5);
-    padding: 2rem;
-    border-radius: 16px;
-    border: 1px solid #a7f3d0;
+.highlight-box h3 {
+  margin-top: 0;
+  font-size: 1.2rem;
+  color: var(--primary);
 }
 
-.col-loss {
-    flex: 1;
-    background: linear-gradient(to bottom right, #fef2f2, #fee2e2);
-    padding: 2rem;
-    border-radius: 16px;
-    border: 1px solid #fecaca;
-}
-
-.col-header {
-    font-weight: 800;
-    font-size: 1.1rem;
-    margin-bottom: 1.5rem;
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-}
-
-.col-benefit .col-header { color: #065f46; }
-.col-loss .col-header { color: #991b1b; }
-
-.list-check ul, .list-cross ul {
-    list-style: none;
-    margin: 0 !important;
-    padding-left: 0 !important;
-}
-
-.list-check li, .list-cross li {
-    margin-bottom: 0.8rem;
-    font-size: 0.95rem;
-    line-height: 1.4;
-    display: flex;
-    align-items: flex-start;
-}
-
-.list-check li::before {
-    content: "✅";
-    margin-right: 10px;
-    flex-shrink: 0;
-}
-
-.list-cross li::before {
-    content: "⚠️";
-    margin-right: 10px;
-    flex-shrink: 0;
-}
-
-.concept-box {
-    background: #312e81;
-    color: white;
-    padding: 2.5rem;
-    border-radius: 16px;
-    margin: 3rem 0;
-    position: relative;
-    overflow: hidden;
-    box-shadow: 0 15px 30px -5px rgba(49, 46, 129, 0.4);
-}
-
-.concept-box::before {
-    content: "⚖️";
-    position: absolute;
-    right: -20px;
-    top: -10px;
-    font-size: 10rem;
-    opacity: 0.1;
-    transform: rotate(15deg);
-}
-
-.concept-box h3 {
-    color: var(--accent);
-    margin-top: 0;
-    font-size: 1.5rem;
-}
-
-.concept-box p {
-    color: #e0e7ff;
-    margin-bottom: 0;
-}
-
-blockquote {
-    border-left: 6px solid var(--accent);
-    margin: 2.5rem 0;
-    padding: 1.5rem 2rem;
-    background: #fffbeb;
-    border-radius: 0 12px 12px 0;
-    font-family: "Merriweather", serif;
-    font-size: 1.2rem;
-    font-style: italic;
-    color: #92400e;
-}
-
+/* Reflective Section Styles (Updated) */
 .reflective-section {
-    background: #f8fafc;
-    border: 2px dashed var(--primary);
-    padding: 2.5rem;
-    border-radius: 16px;
-    margin-top: 4rem;
-}
-
-.license-box {
-    margin-top: 3rem;
-    text-align: center;
-    padding: 2rem;
-    background: var(--white);
-    border-radius: 12px;
-    border: 1px solid var(--border);
-}
-
-footer {
-  background: var(--white);
-  padding: 4rem 0;
-  text-align: center;
   margin-top: 5rem;
+  padding: 3rem;
+  background: #fff;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Dekorasi background untuk refleksi */
+.reflective-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 6px;
+  background: linear-gradient(90deg, var(--accent), var(--primary));
+}
+
+.reflective-section h2 {
+  font-size: 1.8rem;
+  color: var(--text-dark);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.reflection-grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.reflection-item h4 {
+  font-size: 1.1rem;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.reflection-item p {
+  font-size: 1rem;
+  color: #475569;
+  margin-bottom: 0;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 4rem 0;
+  margin-top: 4rem;
+  color: #64748b;
   border-top: 1px solid var(--border);
+  background: white;
 }
 
 /* Responsive */
 @media (max-width: 768px) {
-  .article-header { padding: 7rem 1.5rem 4rem; min-height: 400px; }
-  .article-header h1 { font-size: 2rem; }
-  .article-content { padding: 2rem 1.25rem; }
-  
+  .article-header {
+    padding: 8rem 1.5rem 4rem;
+  }
+  .article-header h1 {
+    font-size: 2rem;
+  }
+  .article-content {
+    padding: 2rem 1.5rem;
+  }
+
   .figure-float-right {
     float: none;
     width: 100%;
     margin: 2rem 0;
   }
-  
-  .image-grid { grid-template-columns: 1fr; }
-  .comparison-box { flex-direction: column; }
-  
+
+  .image-grid {
+    grid-template-columns: 1fr;
+  }
+
   .article-content > p:first-of-type::first-letter {
-      font-size: 3rem;
+    font-size: 3.5rem;
   }
 }
